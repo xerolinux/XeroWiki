@@ -6,7 +6,7 @@ description: XeroLinux distro documentation covering installation, features, and
 import { Image } from 'astro:assets';
 import xerolinux from '../../assets/images/XeroLinux.png';
 import ventoy from '../../assets/images/Ventoy.png';
-// // import xenDemo from '../../assets/images/xen-installer-demo.gif';
+import xenDemo from '../../assets/images/xen-installer-demo.gif';
 import nvidiaRtx from '../../assets/images/nvidia-rtx.png';
 import xtoolkit from '../../assets/images/xtoolkit.png';
 import techxero from '../../assets/images/Tech.jpeg';
@@ -63,7 +63,7 @@ We also tried our best to make the **nVidia** ISO robust by including laptop sup
 
 ---
 
-## GPU Swap Detection
+## Swaping GPUs
 
 **XeroLinux** includes a small background service that checks which graphics hardware is inside your computer by reading standard system information. When it notices a change, for example if you install an **nVidia** card or remove one, it records the change and shows a popup notification in Plasma. Nothing runs unless something actually changes.
 
@@ -88,7 +88,6 @@ Avoid burning with Etcher or similar tools. There's no fallback if SystemD-Boot 
 
 ---
 
-{/*
 ## Xen Installer
 
 **XeroLinux** ships with **Xen**, its own graphical installer purpose-built by the XeroLinux Team with deep integration into the distro.
@@ -108,7 +107,6 @@ Xen also supports:
 - **BTRFS** with compression, plus automatic snapshotting via Snapper and Grub-BTRFS
 
 ---
-*/}
 
 ## Post-Install Setup
 
